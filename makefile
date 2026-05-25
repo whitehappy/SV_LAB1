@@ -44,3 +44,5 @@ rung:
 # 清理
 clean:
 	rm -rf *.log* work *.wlf cov.txt
+
+	
